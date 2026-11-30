@@ -126,10 +126,29 @@
   }
 
   /* Dados */
-  .facts { display: grid; grid-template-columns: repeat(2, 1fr); margin: 0; border-bottom: 1px solid var(--line); }
-  .facts div { padding: 20px 10px 20px 0; min-width: 0; }
-  .facts dt { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-2); }
-  .facts dd { margin: 4px 0 0; font: 700 clamp(16px, 4.6vw, 22px)/1.25 var(--serif); }
+.facts {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin: 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.facts div {
+  padding: 20px 10px 20px 0;
+  min-width: 0;
+}
+
+.facts dt {
+  font-size: 11px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+}
+
+.facts dd {
+  margin: 4px 0 0;
+  font: 700 clamp(14px, 3.8vw, 22px)/1.25 var(--serif);
+}
 
   section { padding-block: 56px; }
 
@@ -394,8 +413,18 @@
 <main>
   <div class="wrap">
     <dl class="facts">
-      <div><dt>Duração</dt><dd>21 dias</dd></div>
-      <div><dt>Rota</dt><dd>Tóquio, Quioto, Osaka</dd></div>
+      <div>
+        <dt>Data</dt>
+        <dd>3 de Outubro de 2027</dd>
+      </div>
+      <div>
+        <dt>Duração</dt>
+        <dd>21 dias</dd>
+      </div>
+      <div>
+        <dt>Rota</dt>
+        <dd>Tóquio, Quioto, Osaka</dd>
+      </div>
     </dl>
   </div>
 
